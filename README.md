@@ -21,6 +21,12 @@ Publishing content across platforms usually involves repeated manual checks: fro
 npm install
 ```
 
+From GitHub Packages:
+
+```bash
+npm install @liamlingo/etpost --registry=https://npm.pkg.github.com
+```
+
 ## Usage
 
 ```bash

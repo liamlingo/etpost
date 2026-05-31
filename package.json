@@ -1,5 +1,5 @@
 {
-  "name": "etpost",
+  "name": "@liamlingo/etpost",
   "version": "0.1.0",
   "description": "Article and content publishing workflow automation tools.",
   "type": "module",
@@ -10,7 +10,7 @@
     "CHANGELOG.md"
   ],
   "bin": {
-    "etpost": "./src/cli.js"
+    "etpost": "src/cli.js"
   },
   "scripts": {
     "check": "node src/cli.js check",
@@ -34,7 +34,8 @@
   },
   "homepage": "https://github.com/liamlingo/etpost#readme",
   "publishConfig": {
-    "access": "public"
+    "access": "public",
+    "registry": "https://npm.pkg.github.com"
   },
   "engines": {
     "node": ">=20"
