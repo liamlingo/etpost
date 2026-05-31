@@ -1,9 +1,10 @@
 {
   "name": "@liamlingo/etpost",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Article and content publishing workflow automation tools.",
   "type": "module",
   "files": [
+    ".etpostrc.example.json",
     "src",
     "README.md",
     "LICENSE",

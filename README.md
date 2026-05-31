@@ -40,11 +40,41 @@ npm link
 etpost check path/to/article.md
 ```
 
+Check more than one file:
+
+```bash
+etpost check articles/*.md
+```
+
+Print machine-readable output for CI or other automation:
+
+```bash
+etpost check articles/*.md --json
+```
+
 Example output:
 
 ```text
 Ready to publish: article.md
 ```
+
+## Configuration
+
+Create `.etpostrc.json` in your project root to customize publishing readiness checks:
+
+```json
+{
+  "requiredFields": ["title", "description"],
+  "maxTitleLength": 80,
+  "maxDescriptionLength": 160
+}
+```
+
+Supported options:
+
+- `requiredFields`: frontmatter fields that must be present.
+- `maxTitleLength`: maximum allowed `title` length.
+- `maxDescriptionLength`: maximum allowed `description` length.
 
 ## Development
 

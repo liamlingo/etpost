@@ -4,10 +4,12 @@
 
 ## Phase 1: Publishing Readiness
 
-- Markdown frontmatter checks.
-- Required metadata validation.
-- Local CLI output for publishing readiness.
-- CI-ready command behavior.
+- Markdown frontmatter checks. Done in `0.1.0`.
+- Required metadata validation. Done in `0.1.0`.
+- Configurable metadata validation. In progress for `0.2.0`.
+- Local CLI output for publishing readiness. Done in `0.1.0`.
+- CI-ready JSON output. In progress for `0.2.0`.
+- Multi-file checks for article collections. In progress for `0.2.0`.
 
 ## Phase 2: Workflow Automation
 

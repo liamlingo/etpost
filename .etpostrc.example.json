@@ -1,0 +1,5 @@
+{
+  "requiredFields": ["title", "description"],
+  "maxTitleLength": 80,
+  "maxDescriptionLength": 160
+}
