@@ -1,0 +1,25 @@
+{
+  "name": "etpost",
+  "version": "0.1.0",
+  "description": "Article and content publishing workflow automation tools.",
+  "type": "module",
+  "bin": {
+    "etpost": "./src/cli.js"
+  },
+  "scripts": {
+    "check": "node src/cli.js check",
+    "test": "node --test"
+  },
+  "keywords": [
+    "publishing",
+    "markdown",
+    "automation",
+    "content-workflow",
+    "open-source"
+  ],
+  "author": "liamlingo",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
