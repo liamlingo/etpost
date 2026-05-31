@@ -55,4 +55,35 @@ title: Empty
     assert.equal(result.ok, false);
     assert.match(result.issues.join("\n"), /empty/);
   });
+
+  it("uses configured required fields", () => {
+    const result = analyzeMarkdown(`---
+title: Launch notes
+---
+
+Body text.
+`, {
+      requiredFields: ["title", "description"]
+    });
+
+    assert.equal(result.ok, false);
+    assert.match(result.issues.join("\n"), /description/);
+  });
+
+  it("checks configured title and description lengths", () => {
+    const result = analyzeMarkdown(`---
+title: This title is too long
+description: This description is also too long
+---
+
+Body text.
+`, {
+      maxTitleLength: 10,
+      maxDescriptionLength: 20
+    });
+
+    assert.equal(result.ok, false);
+    assert.match(result.issues.join("\n"), /title length/);
+    assert.match(result.issues.join("\n"), /description length/);
+  });
 });
