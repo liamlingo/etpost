@@ -3,6 +3,12 @@
   "version": "0.1.0",
   "description": "Article and content publishing workflow automation tools.",
   "type": "module",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
   "bin": {
     "etpost": "./src/cli.js"
   },
@@ -19,6 +25,17 @@
   ],
   "author": "liamlingo",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/liamlingo/etpost.git"
+  },
+  "bugs": {
+    "url": "https://github.com/liamlingo/etpost/issues"
+  },
+  "homepage": "https://github.com/liamlingo/etpost#readme",
+  "publishConfig": {
+    "access": "public"
+  },
   "engines": {
     "node": ">=20"
   }
