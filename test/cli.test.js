@@ -92,6 +92,25 @@ Body text.
       await rm(dir, { force: true, recursive: true });
     }
   });
+
+  it("fails when any glob pattern matches no files", async () => {
+    const dir = await mkdtemp(join(tmpdir(), "etpost-empty-glob-"));
+    try {
+      const ready = join(dir, "ready.md");
+      await writeFile(ready, readyArticle("Ready"));
+
+      const result = spawnSync(
+        process.execPath,
+        [cliPath, "check", ready, join(dir, "*.missing.md")],
+        { encoding: "utf8" }
+      );
+
+      assert.equal(result.status, 1);
+      assert.match(result.stderr, /No input files matched/);
+    } finally {
+      await rm(dir, { force: true, recursive: true });
+    }
+  });
 });
 
 function readyArticle(title) {

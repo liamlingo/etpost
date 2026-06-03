@@ -46,6 +46,8 @@ Check more than one file:
 etpost check articles/*.md
 ```
 
+If any glob pattern matches no files, the command exits non-zero so CI can catch mistyped paths.
+
 Print machine-readable output for CI or other automation:
 
 ```bash

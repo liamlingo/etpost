@@ -101,6 +101,10 @@ async function expandPaths(paths) {
       .sort()
       .map((entry) => join(directory, entry));
 
+    if (matches.length === 0) {
+      throw new Error(`No input files matched: ${path}`);
+    }
+
     expanded.push(...matches);
   }
 
